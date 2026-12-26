@@ -2,9 +2,6 @@
 
 **cinnamon menu** is a modern, client-side gorilla tag mod menu built on the stupid template. it features a world-space ugui menu with procedural rounded/gradient sprites, 20 theme presets, an always-on quick monitor panel on the in-game computermonitor screen, a matching desktop overlay, and a large collection of movement, advantage, overpowered, safety, visual, and legacy mods — all client-side with no new rpcs beyond what the game's own gorillacomputer already uses.
 
-## menu name
-**cinnamon menu** (configurable in `plugininfo.cs`)
-
 ## installation
 
 1. download or clone this repository
