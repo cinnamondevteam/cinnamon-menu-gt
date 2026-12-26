@@ -1,16 +1,19 @@
 # cinnamon menu
 
 **cinnamon menu** is a modern, client-side gorilla tag mod menu built on the stupid template. it features a world-space ugui menu with procedural rounded/gradient sprites, 20 theme presets, an always-on quick monitor panel on the in-game computermonitor screen, a matching desktop overlay, and a large collection of movement, advantage, overpowered, safety, visual, and legacy mods — all client-side with no new rpcs beyond what the game's own gorillacomputer already uses.
+<p align="center">
+  <img width="309" height="300" alt="Screenshot 2026-12-26 025354" src="https://github.com/user-attachments/assets/51720b1a-cec6-4e6b-a601-74f1c14ee559" />
+  <img width="465" height="300" alt="Screenshot 2026-12-26 025334" src="https://github.com/user-attachments/assets/780c4ab0-bc67-41f9-aecd-a8cc33b1b745" />
+</p>
 
 ## installation
 
 1. download or clone this repository
 2. change your `<gamepath>` (gorilla tag directory) in `directory.build.props` if required
-3. change the menu name in `plugininfo.cs` if desired
-4. edit the menu visuals in `menu/settings.cs` and `classes/modernui.cs`
-5. add buttons in `menu/buttons.cs`
-6. build with `dotnet build cinnamonmenu.csproj -p:ci=true -t:rebuild -v:quiet` or `ctrl` + `shift` + `b` in visual studio — the dll is copied to your plugins folder automatically unless `ci=true` is set
-7. launch gorilla tag — the menu appears when you open your wrist computer
+3. edit the menu visuals in `menu/settings.cs` and `classes/modernui.cs`
+4. add buttons in `menu/buttons.cs`
+5. build with `dotnet build cinnamonmenu.csproj -p:ci=true -t:rebuild -v:quiet` or `ctrl` + `shift` + `b` in visual studio — the dll is copied to your plugins folder automatically unless `ci=true` is set
+6. launch gorilla tag — the menu appears when you open your wrist computer
 
 ## menu controls
 
@@ -23,8 +26,6 @@
 ### modern world-space menu
 - procedural rounded/gradient sliced sprites, shadow/glow, textmeshpro text (bahnschrift bold/regular, fallback segoe ui → arial → tmp default)
 - invisible boxcollider trigger hitboxes under the menu root (layer 0 keyboard mode / layer 2 vr mode)
-- menu held 15 cm in front of the holding hand so it no longer clips through your palm/fingers
-- hitbox front faces sit flush with the visible panel so taps trigger on contact
 
 ### 20 theme presets
 cinnamon, midnight, neon grape, cyber lime, crimson, oceanic, sunset, glacier, royal gold, emerald, cotton candy, monochrome, vaporwave, amber, blood moon, arctic, paper, toxic, cobalt, aurora
@@ -112,5 +113,4 @@ cinnamonmenu.menu-v1.0.0/
 ```
 
 ---
-
-**compile-verified only.** no live vr runtime testing is available. test in a private room before using in public.
+some things may be buggy and may not work because some things werent tested. report issues please.
